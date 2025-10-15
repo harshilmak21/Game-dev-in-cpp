@@ -1,0 +1,9 @@
+#include "raylib.h"
+int main(){
+    // Window Dimensions
+    int WindowDimensions[2] = {1024,760};
+    //Initialize the window
+    InitWindow(WindowDimensions[0], WindowDimensions[1],"finalgame");
+    CloseWindow();
+
+}
